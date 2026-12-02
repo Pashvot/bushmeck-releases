@@ -1,6 +1,21 @@
+# Binaries are normally kept out of git. The release set below is the exception:
+# it is published as plain files at the repo root and served through
+# raw.githubusercontent.com (Render FILES_BASE_URL), so /files/<name> 302s here.
 *.jar
 *.exe
 *.dll
 *.zip
 manifest.json
 manifest.json.sig
+
+!neverlast.jar
+!client.jar
+!divine-patch.jar
+!Neverlast.exe
+!NeverlastSetup.exe
+!NeverlastUpdater.exe
+!neverlast_guard.dll
+!neverlast_libs.zip
+!neverlast.catalog
+!neverlast.catalog.sig
+!manifest.json

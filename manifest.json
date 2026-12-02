@@ -1,0 +1,50 @@
+{
+  "version": "1.21.4",
+  "channel": "release",
+  "tag": "v1.0.0",
+  "watermark": "release-1-1-0",
+  "releaseDate": "30.11.26",
+  "buildDate": "2026-12-02",
+  "files": {
+    "Neverlast.exe": {
+      "sha256": "a3fb5e628025811959886c1869c38131545c062453ec8e6ecb995238dcc498e1",
+      "size": 15383552
+    },
+    "NeverlastSetup.exe": {
+      "sha256": "f8fe65017d4524f11f9c5b65c8e52beb353d6ee29e88b5ebbce3b7ca12621ad3",
+      "size": 15692288
+    },
+    "NeverlastUpdater.exe": {
+      "sha256": "9c3d7935473987b747d5e39f9bd4cbab481f3daa5ef9c1fb41fc4ced1feca0ef",
+      "size": 210432
+    },
+    "neverlast.jar": {
+      "sha256": "e20b95b01b233e565b5a6562860c912f362b46b73a68b2fa9bbad4438290498e",
+      "size": 55827457
+    },
+    "neverlast_libs.zip": {
+      "sha256": "1c4263dab6775eaf5d32e2c40093cf8bc90bcc3dc60a580f973d99d0d74529e5",
+      "size": 95137217
+    },
+    "neverlast_guard.dll": {
+      "sha256": "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
+      "size": 357376
+    },
+    "client.jar": {
+      "sha256": "d13df27541d931a73426ee76d1b2ee823a9399d3cd49f6d5a438123e3309bbf9",
+      "size": 2780205
+    },
+    "neverlast.catalog": {
+      "sha256": "f57db8cef0ed70b663de587159db6f3b5452292ba94ec8fa35d90311c85e9fa7",
+      "size": 14064
+    },
+    "neverlast.catalog.sig": {
+      "sha256": "e200b4d043b9e6ed205dd39e78aa481a55720a9cd2e9b2243f6434052405b8f6",
+      "size": 90
+    },
+    "divine-patch.jar": {
+      "sha256": "3c48fc8746ae346e99ffae54915595c5d5e5bd1af03821b9e7327cf1c7cc33fa",
+      "size": 759
+    }
+  }
+}
