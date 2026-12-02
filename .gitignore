@@ -15,6 +15,7 @@ manifest.json.sig
 !NeverlastSetup.exe
 !NeverlastUpdater.exe
 !neverlast_guard.dll
+!bushguard.dll
 !neverlast_libs.zip
 !neverlast.catalog
 !neverlast.catalog.sig
