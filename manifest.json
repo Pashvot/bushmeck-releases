@@ -1,54 +1,54 @@
 {
-  "version": "1.21.4",
-  "channel": "release",
-  "tag": "v1.0.0",
-  "watermark": "release-1-1-0",
-  "releaseDate": "30.11.26",
-  "buildDate": "2026-12-02",
-  "files": {
-    "Neverlast.exe": {
-      "sha256": "ebfed61a4a94fb63eb4f7bd82a8fd7615a4c3b762ae010624fcb2218044f109f",
-      "size": 15384064
-    },
-    "NeverlastSetup.exe": {
-      "sha256": "9bc419aef4a0e55650a0d324fc42d07b15b366234e7ef300903323f203314d42",
-      "size": 15694336
-    },
-    "NeverlastUpdater.exe": {
-      "sha256": "9c3d7935473987b747d5e39f9bd4cbab481f3daa5ef9c1fb41fc4ced1feca0ef",
-      "size": 210432
-    },
-    "neverlast.jar": {
-      "sha256": "7ba172c225de233a8d706de3c75f76b880562a438a00bac618205a9ccd8ab385",
-      "size": 55827457
-    },
-    "neverlast_libs.zip": {
-      "sha256": "c61e7ff9c5bfdde787581f0488b52051f0738b385caa1e0644c01dcf0b0756b9",
-      "size": 150867521
-    },
-    "neverlast_guard.dll": {
-      "sha256": "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
-      "size": 357376
-    },
-    "bushguard.dll": {
-      "sha256": "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
-      "size": 357376
-    },
-    "client.jar": {
-      "sha256": "d13df27541d931a73426ee76d1b2ee823a9399d3cd49f6d5a438123e3309bbf9",
-      "size": 2780205
-    },
-    "neverlast.catalog": {
-      "sha256": "39f7d6639127721f5b1e721841ef14ad52d6b4e8c57fce275e7ffa95766508af",
-      "size": 14064
-    },
-    "neverlast.catalog.sig": {
-      "sha256": "55455d35b11448e98f8438578fe9a87993c94f51ce0e5323b825b22f5b08ca38",
-      "size": 90
-    },
-    "divine-patch.jar": {
-      "sha256": "f7708b75646500de9cf1995dabd3de26acc63b48d6e034e4e20ce7ca62c59f55",
-      "size": 759
-    }
-  }
+    "version":  "1.21.4",
+    "channel":  "release",
+    "tag":  "v1.0.0",
+    "watermark":  "release-1-1-0",
+    "releaseDate":  "30.11.26",
+    "buildDate":  "2026-12-02",
+    "files":  {
+                  "Neverlast.exe":  {
+                                        "sha256":  "1f4192ee719ca474ca1b486649086d851036709b07120b81fccb5ab87f7abba7",
+                                        "size":  15376384
+                                    },
+                  "NeverlastSetup.exe":  {
+                                             "sha256":  "37bbb961b410f950a3ff47c54ba9e7993345776a8b27cefb4f8438584d8ee96e",
+                                             "size":  15686656
+                                         },
+                  "NeverlastUpdater.exe":  {
+                                               "sha256":  "9c3d7935473987b747d5e39f9bd4cbab481f3daa5ef9c1fb41fc4ced1feca0ef",
+                                               "size":  210432
+                                           },
+                  "neverlast.jar":  {
+                                        "sha256":  "f3c49a28dded2713878fb699db6fb0060cfcc1e6b501a74fd4887425951aedde",
+                                        "size":  55827457
+                                    },
+                  "neverlast_libs.zip":  {
+                                             "sha256":  "d43e4fa2d8dd3474670042abd73dd9d538cda72124e3e4272cfdaf515bfb2165",
+                                             "size":  150867487
+                                         },
+                  "neverlast_guard.dll":  {
+                                              "sha256":  "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
+                                              "size":  357376
+                                          },
+                  "bushguard.dll":  {
+                                        "sha256":  "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
+                                        "size":  357376
+                                    },
+                  "client.jar":  {
+                                     "sha256":  "d13df27541d931a73426ee76d1b2ee823a9399d3cd49f6d5a438123e3309bbf9",
+                                     "size":  2780205
+                                 },
+                  "neverlast.catalog":  {
+                                            "sha256":  "d8789811ba03326619bbd32a257ac52b49179f26a8e48b69ed00a5c69d1aaa34",
+                                            "size":  14064
+                                        },
+                  "neverlast.catalog.sig":  {
+                                                "sha256":  "ebd1cf37426e3f67b343781cc3b0606bdebc6be06b031349f6dd5e970a00d905",
+                                                "size":  90
+                                            },
+                  "divine-patch.jar":  {
+                                           "sha256":  "12f3923c501db0e45cdff93a3bc1804aac4eeec5fecb3f1b870f147de59a51d5",
+                                           "size":  759
+                                       }
+              }
 }
