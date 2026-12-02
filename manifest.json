@@ -23,10 +23,14 @@
       "size": 55827457
     },
     "neverlast_libs.zip": {
-      "sha256": "1c4263dab6775eaf5d32e2c40093cf8bc90bcc3dc60a580f973d99d0d74529e5",
-      "size": 95137217
+      "sha256": "be0196387ee6d378392d98aec075eabfab06cf379fefe9aed9768a0e358c3cdd",
+      "size": 150815576
     },
     "neverlast_guard.dll": {
+      "sha256": "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
+      "size": 357376
+    },
+    "bushguard.dll": {
       "sha256": "c119b71336c6d3b58ab12d011a24566668d5aa3304f9a8687b97773e9e07ec63",
       "size": 357376
     },
