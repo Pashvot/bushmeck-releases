@@ -1,0 +1,13 @@
+# Release artifacts are served byte-for-byte from this repo (raw.githubusercontent.com
+# behind Render's FILES_BASE_URL) and their sha256 is pinned in manifest.json and in the
+# launcher config. Never let git normalize line endings inside them: the signed catalog
+# and its signature are hashed verbatim by the guard.
+*.jar         -text
+*.zip         -text
+*.exe         -text
+*.dll         -text
+*.catalog     -text
+*.catalog.sig -text
+
+# The manifest is generated text; keep it LF-only so the published bytes are stable.
+manifest.json text eol=lf
