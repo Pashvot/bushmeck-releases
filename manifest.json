@@ -1,62 +1,82 @@
 {
-    "version": "2.0.0",
-    "channel": "release",
-    "tag": "v1.0.0",
-    "watermark": "release-2-0-0",
-    "releaseDate": "02.12.26",
-    "buildDate": "2026-12-02",
-    "files": {
-        "Neverlast.exe": {
-            "sha256": "7fa766f459c6d15ddc33690f2c5352a0ad4b49be0c604429404a66bf1d907a34",
-            "size": 15377920
-        },
-        "NeverlastSetup.exe": {
-            "sha256": "af77cdeec6eeaef314905e2b78b664039dd6874544259d745687822d89cfdf67",
-            "size": 15688192
-        },
-        "NeverlastUpdater.exe": {
-            "sha256": "e4ce5e784ef2438998728a18756467ad92c5b78512ee2194dd744feded4942bb",
-            "size": 210432
-        },
-        "neverlast.jar": {
-            "sha256": "f18cfb9baf576a60e37b963e630b9ca9b6ec9a4e6db8e03c7a812d739d22309d",
-            "size": 55827460
-        },
-        "client.jar": {
-            "sha256": "d13df27541d931a73426ee76d1b2ee823a9399d3cd49f6d5a438123e3309bbf9",
-            "size": 2780205
-        },
-        "neverlast_guard.dll": {
-            "sha256": "5f6443f399346b0a53a8348c394de24f635c225927a09b3ba2c9ec4722b58ec8",
-            "size": 357376
-        },
-        "neverlast.catalog": {
-            "sha256": "01efb15e9f0cd5e8f41431695fc1bfbebca732c9d6b4f5bad098d767040bca84",
-            "size": 14064
-        },
-        "neverlast.catalog.sig": {
-            "sha256": "55a2f8a746d5f05f92d3a3a20f5393428dd8d0976290e76ebb13721b241deb20",
-            "size": 90
-        },
-        "divine-patch.jar": {
-            "sha256": "cd6424f749f597799304a0d51fbe88da607ea9421a098fe837a3886fa3f12e5c",
-            "size": 762
-        },
-        "neverlast_libs.zip": {
-            "sha256": "223a6df15da01aa92d86ea4c6bbf33d2311579599a5d1245ac271d817fb2fc95",
-            "size": 150867499
-        },
-        "jvm17.zip": {
-            "sha256": "c07cf2e64844f7d3b500169c1098bda5760d0089e114179a497dec7a4c371b7b",
-            "size": 187757708
-        },
-        "jvm25.zip": {
-            "sha256": "8765bd736a4e6fd18ad9d760962184653b1dc1af068c8ecc02891cedf9f774e1",
-            "size": 138168192
-        },
-        "bushguard.dll": {
-            "sha256": "5f6443f399346b0a53a8348c394de24f635c225927a09b3ba2c9ec4722b58ec8",
-            "size": 357376
-        }
+  "version": "1.0.0",
+  "channel": "release",
+  "tag": "v1.0.0",
+  "watermark": "release-1-0-0",
+  "releaseDate": "02.12.26",
+  "buildDate": "2026-12-05",
+  "files": {
+    "Neverlast.exe": {
+      "sha256": "d091686f7fffa8c0f18a5ed378f5b22be1468fc74e39144a465bfe679cb7a74e",
+      "size": 15380992
+    },
+    "NeverlastSetup.exe": {
+      "sha256": "29479bf8350c1b53a2fa27a9a2ce06caa6c5b6719ce089100509286795a3cfce",
+      "size": 15688704
+    },
+    "NeverlastUpdater.exe": {
+      "sha256": "d11f35fe0ce5f38fb2adb938c9c09edd8c768297c3ab2bbe55e90d2fe648b3e0",
+      "size": 210432
+    },
+    "neverlast.jar": {
+      "sha256": "3ba39e3ba0eb3ac60e023436e0a85a42a78e67be7925b9542995640f55751d44",
+      "size": 55781372
+    },
+    "neverlast.catalog": {
+      "sha256": "7a0b84d70aee837e7e93152ddbcc78f854b5365d4081532a3564382b08464d64",
+      "size": 8756
+    },
+    "neverlast.catalog.sig": {
+      "sha256": "c07b02eda2e034f3b833ea3e7f86bf426f6f592d83b98b52b283321800f937cd",
+      "size": 90
+    },
+    "divine-patch.jar": {
+      "sha256": "b2e8cda2636bb4700ad2d0c086a07754618d94c95d0c13099921841e41e7989e",
+      "size": 763
+    },
+    "neverlast_libs.zip": {
+      "sha256": "ecec9d27661ee581751a58d1206fc566be9d8b70fed3e7478411d06a7bc828e8",
+      "size": 127886059
+    },
+    "jvm17.zip": {
+      "sha256": "c07cf2e64844f7d3b500169c1098bda5760d0089e114179a497dec7a4c371b7b",
+      "size": 187757708
+    },
+    "jvm25.zip": {
+      "sha256": "8765bd736a4e6fd18ad9d760962184653b1dc1af068c8ecc02891cedf9f774e1",
+      "size": 138168192
+    },
+    "bushguard.dll": {
+      "sha256": "dd9e507988dcecb17d0d02a1ab606c23f46002095618cef44969a2d7d78ea175",
+      "size": 406528
+    },
+    "Deffender.exe": {
+      "sha256": "d091686f7fffa8c0f18a5ed378f5b22be1468fc74e39144a465bfe679cb7a74e",
+      "size": 15380992
+    },
+    "DeffenderUpdater.exe": {
+      "sha256": "d11f35fe0ce5f38fb2adb938c9c09edd8c768297c3ab2bbe55e90d2fe648b3e0",
+      "size": 210432
+    },
+    "deffender.jar": {
+      "sha256": "3ba39e3ba0eb3ac60e023436e0a85a42a78e67be7925b9542995640f55751d44",
+      "size": 55781372
+    },
+    "deffender.catalog": {
+      "sha256": "7a0b84d70aee837e7e93152ddbcc78f854b5365d4081532a3564382b08464d64",
+      "size": 8756
+    },
+    "deffender.catalog.sig": {
+      "sha256": "c07b02eda2e034f3b833ea3e7f86bf426f6f592d83b98b52b283321800f937cd",
+      "size": 90
+    },
+    "DeffenderSetup.exe": {
+      "sha256": "29479bf8350c1b53a2fa27a9a2ce06caa6c5b6719ce089100509286795a3cfce",
+      "size": 15688704
+    },
+    "divine_libs.zip": {
+      "sha256": "ecec9d27661ee581751a58d1206fc566be9d8b70fed3e7478411d06a7bc828e8",
+      "size": 127886059
     }
+  }
 }
